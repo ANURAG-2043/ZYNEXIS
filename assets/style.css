@@ -104,3 +104,18 @@
 .whatsapp-float:hover{transform:translateY(-2px);box-shadow:0 9px 24px #071d3e45}
 .whatsapp-float svg{width:22px;height:22px;fill:currentColor}
 @media(max-width:560px){.whatsapp-float{left:14px;bottom:14px;padding:12px}.whatsapp-float span{display:none}}
+
+/* Text-only homepage hero */
+.flagship-hero{background:linear-gradient(110deg,#fff 0%,#f7faff 100%);padding:86px 0 76px}
+.flagship-hero .hero-grid{display:block}
+.flagship-hero .hero-copy{max-width:780px;border-left:3px solid var(--cyan);padding-left:28px}
+.flagship-hero h1{max-width:740px}
+.flagship-hero .lead{max-width:680px}
+@media(max-width:850px){.flagship-hero{padding:50px 0}.flagship-hero .hero-copy{padding-left:18px}}
+
+/* Company overview on the homepage */
+.company-overview{border-bottom:1px solid var(--line)}
+.company-overview-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,80px);align-items:start}
+.company-overview h2{max-width:420px}
+.company-overview .muted{margin-bottom:14px}
+@media(max-width:850px){.company-overview-grid{grid-template-columns:1fr;gap:8px}}
