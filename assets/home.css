@@ -1,0 +1,67 @@
+
+/* Homepage layout */
+.home-page .wrap,.home-main .container{width:min(1180px,90%);margin:0 auto}
+.home-page .site-header{height:104px}
+.home-page .brand-logo{width:153px;height:88px}
+.home-page .navlinks{font-size:16px;gap:33px}
+.home-page .nav-cta{font-size:16px;padding:15px 23px;border-radius:5px}
+.home-main{line-height:normal}
+.home-main .eyebrow{font:600 13px Consolas,monospace;letter-spacing:2px;color:#256fc0;text-transform:uppercase}
+.home-main .hero{background:linear-gradient(110deg,#fff 10%,#f0f6fd 100%);padding:70px 0 65px}
+.home-main .copy{border-left:4px solid #49bce5;padding-left:29px;max-width:900px}
+.home-main h1{font-size:clamp(40px,5vw,65px);line-height:1.05;letter-spacing:-.05em;margin:17px 0 18px;max-width:840px;color:#102e5b}
+.home-main .lead{font-size:21px;line-height:1.55;color:#50637e;max-width:760px;margin:0 0 24px}
+.home-main .actions{display:flex;gap:12px;flex-wrap:wrap}
+.home-main .button{display:inline-flex;align-items:center;justify-content:center;background:#2051a0;color:white;border:1px solid #2051a0;border-radius:5px;padding:15px 23px;font-size:16px;font-weight:600;text-decoration:none}
+.home-main .button.outline{color:#2051a0;background:transparent}
+.home-main .button:hover{background:#102e5b;color:white;border-color:#102e5b}
+.home-main .location{font-size:14px;color:#647791;margin:20px 0 0}
+.home-main .facts{border-top:1px solid #dce5ef;border-bottom:1px solid #dce5ef;padding:25px 0;background:#fff}
+.home-main .fact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.home-main .fact{border-left:2px solid #50bfe8;padding-left:16px}
+.home-main .fact strong{display:block;font-size:18px;color:#102b53}
+.home-main .fact span{display:block;font:11px Consolas,monospace;color:#647791;letter-spacing:.7px;text-transform:uppercase;margin-top:5px}
+.home-main .about{padding:48px 0 40px;background:#f7faff}
+.home-main .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.home-main .about h2,.home-main .product h2,.home-main .next h2,.home-main .strength h2,.home-main .contact h2{font-size:clamp(28px,3vw,36px);line-height:1.14;letter-spacing:-1.2px;margin:12px 0}
+.home-main .about p,.home-main .product p,.home-main .next p,.home-main .strength p,.home-main .contact p{font-size:17px;line-height:1.55;color:#50637e;margin:0 0 14px}
+.home-main .more{font-size:16px;color:#2051a0;font-weight:600}
+.home-main .more:hover{text-decoration:underline}
+.home-main .product{padding:48px 0;border-top:1px solid #dce5ef}
+.home-main .product-copy{max-width:760px}
+.home-main .next{background:#eef4fb;padding:42px 0}
+.home-main .road{display:flex;align-items:center;justify-content:space-between;gap:20px;background:white;border:1px solid #d1dfed;padding:20px 25px;margin-top:18px}
+.home-main .road strong{font-size:19px}
+.home-main .road p{font-size:15px;margin:3px 0 0}
+.home-main .strength{padding:42px 0}
+.home-main .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.home-main .card{border:1px solid #d1dfed;padding:18px;background:white}
+.home-main .card b{font-size:17px;display:block;margin-bottom:7px;color:#102b53}
+.home-main .card p{font-size:14px;margin:0}
+.home-main .contact{background:#102e5b;color:white;padding:34px 0}
+.home-main .contact .container{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.home-main .contact h2{color:white}
+.home-main .contact p{color:#cfdded;margin:0}
+.home-main .contact .button{background:white;color:#2051a0;border-color:white}
+.home-page .site-footer{padding:32px 0 16px}
+.home-page .footer-grid{grid-template-columns:1.3fr 1fr 1fr 1fr;gap:24px}
+.home-page .footer-brand{width:auto;min-width:0;padding:4px;box-shadow:none}
+.home-page .footer-logo{width:155px;height:76px}
+.home-page .copyright{margin-top:18px;padding-top:10px;font:12px var(--sans)}
+@media(max-width:850px){
+ .home-page .site-header{height:82px}
+ .home-page .brand-logo{width:125px;height:74px}
+ .home-main .hero{padding:50px 0}
+ .home-main .about-grid{grid-template-columns:1fr;gap:12px}
+ .home-main .fact-grid,.home-main .cards,.home-page .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .home-main .copy{padding-left:16px}
+ .home-main .lead{font-size:18px}
+ .home-main .fact-grid,.home-main .cards{grid-template-columns:1fr}
+ .home-main .road,.home-main .contact .container{align-items:flex-start;flex-direction:column}
+ .home-main .about,.home-main .product,.home-main .next,.home-main .strength{padding:32px 0}
+ .home-page .footer-grid{grid-template-columns:1fr 1fr}
+}
+
+.home-page .navlinks a{animation:none}
