@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /homepage-preview.html
+
+Sitemap: https://zynexis.tech/sitemap.xml
